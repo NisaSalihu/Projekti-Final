@@ -1,0 +1,204 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #000;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.search {
+  padding: 8px;
+  width: 200px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: black;
+  font-weight: 600;
+}
+
+/* HERO */
+.hero {
+  min-height: 80vh;
+  background: repeating-linear-gradient(
+    to bottom,
+    black,
+    black 20px,
+    white 20px,
+    white 40px
+  );
+  padding: 60px 40px;
+}
+
+.hero-title {
+  text-align: center;
+  background: white;
+  display: inline-block;
+  padding: 15px 30px;
+  margin: 0 auto 50px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 10000x;
+  margin: auto;
+}
+
+.hero-card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+.hero-title {
+  text-align: center;
+  background: white;
+  display: inline-block;
+  padding: 15px 30px;
+  margin: 0 auto 50px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: auto;
+  object-fit: contain;
+}
+
+.hero-card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+}
+
+
+.hero-text {
+  background: white;
+  padding: 40px;
+  text-align: center;
+}
+
+/* ABOUT */
+.about {
+  padding: 60px;
+  text-align: center;
+}
+
+/* PRODUCTS */
+.products {
+  padding: 60px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.product-card {
+  border: 1px solid #ddd;
+  padding: 15px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.product-card a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: white;
+  background: black;
+  padding: 8px 15px;
+}
+
+/* DELIVERY */
+.delivery {
+  background: #f5f5f5;
+  padding: 50px;
+  text-align: center;
+}
+
+/* CONTACT */
+.contact {
+  padding: 60px;
+}
+
+.contact form {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact input,
+.contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.contact button {
+  background: black;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #ddd;
+}
